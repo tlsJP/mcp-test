@@ -1,0 +1,8 @@
+[project]
+name = "mcp-test"
+version = "0.1.0"
+description = "A minimal Python MCP server for learning how agents discover, deploy, and call MCP tools."
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]>=1.2.0",
+]
